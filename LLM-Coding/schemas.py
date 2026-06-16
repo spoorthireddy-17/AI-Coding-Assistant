@@ -11,6 +11,15 @@ class LoginSchema(BaseModel):
     email: str
     password: str
 
-
+class ConversationSchema(BaseModel):
+    title: str
+    
+class MessageSchema(BaseModel):
+    conversation_id: int
+    prompt: str
+    
 class Question(BaseModel):
+
+    conversation_id: int
+
     prompt: str
